@@ -1,0 +1,49 @@
+{
+  "clash": {
+    "group_count": 12,
+    "node_count": 216,
+    "protocol_counts": {
+      "hysteria2": 7,
+      "trojan": 6,
+      "vless": 201,
+      "vmess": 2
+    },
+    "rule_count": 3378,
+    "sha256": "42ad4604f3a780f1d60c6753ffa5b225c00e310867494917b2236970b1a8d781",
+    "source_sha256": "cc2988e930fdc15ea26f87c753d43d8fda4dbdb99b29576b4125cc299736792a"
+  },
+  "generator_version": "1.0.0",
+  "ocr": {
+    "confidence": 0.7778,
+    "recognised_frames": 542,
+    "sampled_frames": 603,
+    "timestamp_seconds": 86.4
+  },
+  "ok": true,
+  "source": "SFZY public YouTube disclosure and resource Worker",
+  "updated_at": "2026-08-31T05:22:39+00:00",
+  "v2ray": {
+    "format": "plain-links",
+    "link_count": 216,
+    "scheme_counts": {
+      "hysteria2://": 7,
+      "trojan://": 6,
+      "vless://": 201,
+      "vmess://": 2
+    },
+    "sha256": "dc8b54045b6e43df9a450f3d680a40852b9d9839bce60e9d983b4e8f5053dc37"
+  },
+  "video": {
+    "id": "vJ3x0UiWR1s",
+    "published_at": "2026-08-31T01:09:14+00:00",
+    "title": "8月31日免费节点更新 | 方便快捷获取 | V2rayng、Karing节点Clash苹果ios安卓手机科学上网翻墙8K视频4K，超机场VPN，Vless小火箭、winXray",
+    "url": "https://www.youtube.com/watch?v=vJ3x0UiWR1s"
+  },
+  "video_download": {
+    "bytes": 3618206,
+    "duration_seconds": 160.87,
+    "height": 360,
+    "itag": 18
+  },
+  "worker_source": "L1-Memory"
+}

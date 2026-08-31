@@ -1,0 +1,11 @@
+.work/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local diagnostic output. Published subscriptions live under public/.
+*.log
+
